@@ -1,2 +1,2 @@
-Una wiki es un espacio donde se pueden guardar documentos para explicar las caracteristicas de un proyecto como su funcion, forma de uso, etc.
-En el caso de GitHub cada projecto nuevo trae su propia wiki y puede ser editada y usada por cualquier usuario si es un repositorio publico o solo editable por personas especificas de ser un repositorio privado. Tambien ofrece herramientas como graficos, imagenes, mapas y modelos tridimencionales.
+Una wiki es un espacio donde se pueden guardar documentos para explicar las características de un proyecto como su función, forma de uso, etc.
+En el caso de GitHub, cada proyecto nuevo trae su propia wiki y puede ser editada y usada por cualquier usuario si es un repositorio público o solo editable por personas específicas de ser un repositorio privado. También ofrece herramientas como gráficos, imágenes, mapas y modelos tridimensionales.
